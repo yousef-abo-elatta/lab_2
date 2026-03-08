@@ -1,10 +1,4 @@
-# Git Version Control - Lab 2
-
-## Project Description
-
-This lab demonstrates basic Git operations including branching, merging, tagging, and ignoring files. The goal is to practice working with local and remote repositories using Git and GitHub.
-
----
+# Lab 2
 
 ## Step 1: Create Local Repository
 
@@ -160,7 +154,7 @@ git push origin --delete v1.7
 ---
 
 ## Step 9: Add Image to README
-
+To add image in READme file , you write the title of image in square brackets ![] & name of image in brackets()
 ```
 ![Cup Image](finalll_cup.png)
 ```
